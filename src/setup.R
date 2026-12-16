@@ -2,7 +2,7 @@ install.packages(dplyr)
 install.packages(lubridate)
 install.packages(stringr)
 install.packages(tidyr)
-
+install.packages("aws.s3")
 
 renv::install("dplyr")
 renv::install("lubridate")
