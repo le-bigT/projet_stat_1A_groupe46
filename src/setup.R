@@ -1,10 +1,7 @@
-install.packages(dplyr)
-install.packages(lubridate)
-install.packages(stringr)
-install.packages(tidyr)
-install.packages("aws.s3")
-
 renv::install("dplyr")
 renv::install("lubridate")
 renv::install("stringr")
 renv::install("tidyr")
+renv::install("aws.s3")
+renv::install("readr")
+renv::install("janitor")
