@@ -8,3 +8,15 @@ table(pisast260)
 summary(pisast260)
 # 1er problème : la médiane/la moyenne n'ont pas vraiment de sens. 
 count(pisast260)
+
+## Recherche de la proportion de réponse 1 parmi toutes les réponses (aidé par claude ia)
+mean(pisaFR$ST260Q02JA == 1, na.rm = TRUE)         # part de 1, en proportion
+100 * mean(pisaFR$ST260Q02JA == 1, na.rm = TRUE)
+
+# Idem pour la réponse 2
+mean(pisaFR$ST260Q02JA == 2, na.rm = TRUE)         # part de 2, en proportion
+100 * mean(pisaFR$ST260Q02JA == 2, na.rm = TRUE)
+
+# Idem pour la réponse 3
+mean(pisaFR$ST260Q02JA == 3, na.rm = TRUE)         # part de 3, en proportion
+100 * mean(pisaFR$ST260Q02JA == 3, na.rm = TRUE)
