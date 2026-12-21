@@ -1,0 +1,1 @@
+# calcul du chi 2 de certaines variables :
